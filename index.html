@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Romy de Jong - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Romy de Jong</div>
+      <ul class="nav-links">
+        <li><a href="#over-mij">Over mij</a></li>
+        <li><a href="#opleiding">Opleiding</a></li>
+        <li><a href="#interesses">Interesses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-layout">
+      <div class="hero-content">
+        <p class="badge">Fontys · ICT · Interactive Media</p>
+        <h1>Hi, ik ben Romy.</h1>
+        <p class="hero-subtitle">
+          1e jaars student aan Fontys ICT met de richting <strong>Interactive Media</strong>. 
+          Ik combineer techniek met creativiteit om digitale ervaringen te ontwerpen.
+        </p>
+        <a href="#contact" class="btn-primary">Neem contact op</a>
+      </div>
+
+      <div class="hero-image">
+        <div class="hero-image-frame">
+          <!--
+            Tip: kopieer je poster-afbeelding naar de projectmap als
+            assets/romy-collage.png zodat dit pad werkt.
+          -->
+          <img src="assets/romy-collage.png" alt="Collage poster van Romy de Jong">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="over-mij" class="section">
+      <div class="section-inner about-layout">
+        <div>
+          <h2>Over mij</h2>
+          <p>
+            Ik ben Romy de Jong, een nieuwsgierige en creatieve student die graag ontdekt
+            hoe je digitale producten kunt maken die mensen echt helpen. Ik vind het leuk
+            om na te denken over hoe iets voelt voor een gebruiker, en hoe je dat 
+            vertaalt naar een helder ontwerp.
+          </p>
+          <p>
+            Tijdens projecten werk ik graag samen met anderen, probeer ik nieuwe tools uit
+            en experimenteer ik met verschillende ideeën voordat ik tot een eindconcept kom.
+          </p>
+        </div>
+
+        <aside class="about-card">
+          <div class="about-tagline">Collage vibes</div>
+          <div class="about-name-tiles">
+            <span class="tile tile-r">R</span>
+            <span class="tile tile-o">O</span>
+            <span class="tile tile-m">M</span>
+            <span class="tile tile-y">Y</span>
+          </div>
+          <p class="about-text">
+            Een mix van koffie-vlekken, papierranden en geknipte letters: 
+            precies hoe ik ideeën verzamel. Rommelig beginnen, maar met 
+            aandacht uitwerken tot iets dat klopt.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="opleiding" class="section section-alt">
+      <div class="section-inner grid-2">
+        <div>
+          <h2>Opleiding</h2>
+          <p>
+            Ik studeer <strong>ICT</strong> aan Fontys en heb gekozen voor de richting 
+            <strong>Interactive Media</strong>. In deze richting leer ik hoe je digitale 
+            interfaces ontwerpt en bouwt, van eerste schets tot interactieve prototype.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Wat ik nu leer</h3>
+          <ul>
+            <li>Basis webontwikkeling (HTML, CSS, JavaScript)</li>
+            <li>Interaction design &amp; user experience</li>
+            <li>Visueel ontwerp (kleur, typografie, compositie)</li>
+            <li>Prototyping en testen met gebruikers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="interesses" class="section">
+      <div class="section-inner">
+        <h2>Interesses</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Interface design</h3>
+            <p>
+              Interfaces ontwerpen die duidelijk, mooi en logisch zijn voor de gebruiker.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Interactie &amp; animatie</h3>
+            <p>
+              Kleine animaties en overgangen die een digitale ervaring levendig maken.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Nieuwe tools ontdekken</h3>
+            <p>
+              Experimenteren met design- en prototypingtools om ideeën snel te testen.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="section-inner contact">
+        <div>
+          <h2>Contact</h2>
+          <p>
+            Wil je meer weten over mijn studie of projecten, of gewoon even sparren 
+            over ideeën? Laat dan een bericht achter.
+          </p>
+        </div>
+        <form class="contact-form">
+          <label>
+            Naam
+            <input type="text" name="name" placeholder="Je naam">
+          </label>
+          <label>
+            E-mail
+            <input type="email" name="email" placeholder="je@voorbeeld.nl">
+          </label>
+          <label>
+            Bericht
+            <textarea name="message" rows="4" placeholder="Waar kan ik je mee helpen?"></textarea>
+          </label>
+          <button type="submit" class="btn-primary">Versturen (nog niet actief)</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; <span id="year"></span> Romy de Jong · Fontys ICT - Interactive Media
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
